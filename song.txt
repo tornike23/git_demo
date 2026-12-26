@@ -7,12 +7,9 @@ From the lines
 Shield by shield
 side by side 
 We're marching into destiny
-<<<<<<< HEAD
--------------------------------------
-=======
--------------------------------------
 
+---------------------------------------
 
 danama danama daaaanamaaa
 didi mindori danaamaaa
->>>>>>> 7f77803 (Revert "This reverts commit 56daed363866c02b3dd7d8d1f8917a0755b9db81.")
+
